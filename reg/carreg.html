@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Car Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Car Registration Form</h1>
+
+  <form id="carForm">
+    <h2>Register a Car</h2>
+    <h4>Fill in the details below to register your vehicle.</h4>
+    
+    <h5>Owner's Information</h5>
+    <label>First Name:</label>
+    <input type="text" id="owner" placeholder="First Name" required>
+    
+    <label>Last Name:</label>
+    <input type="text" id="ownerLastName" placeholder="Last Name" required>
+    
+    <label>ID Number:</label>
+    <input type="text" id="ownerID" placeholder="Owner ID" required>
+    
+    <label>Email Address:</label>
+    <input type="email" id="ownerEmail" placeholder="Owner Email" required>
+
+    <hr style="margin: 20px 0; border: 0; border-top: 1px solid #eee;">
+
+    <h5>Vehicle Details</h5>
+    <label>Car Make:</label>
+    <input type="text" id="carMake" placeholder="e.g. Toyota" required>
+    
+    <label>Car Model:</label>
+    <input type="text" id="carModel" placeholder="e.g. Corolla" required>
+    
+    <label>Car Type:</label>
+    <select id="carType" required>
+      <option value="">Select Car Type</option>
+      <option value="Sedan">Sedan</option>
+      <option value="SUV">SUV</option>
+      <option value="Truck">Truck</option>
+      <option value="Coupe">Coupe</option>
+      <option value="Hatchback">Hatchback</option>
+    </select>
+    
+    <label>Year:</label>
+    <input type="number" id="year" placeholder="Year" required>
+    
+    <label>Color:</label>
+    <input type="text" id="color" placeholder="Color" required>
+    
+    <label>VIN:</label>
+    <input type="text" id="vin" placeholder="Vehicle Identification Number" required>
+    
+    <label>Type Of Engine:</label>
+    <select id="engineType" required>
+      <option value="">Select Engine Type</option>
+      <option value="Gasoline">Gasoline</option>
+      <option value="Diesel">Diesel</option>
+      <option value="Electric">Electric</option>
+      <option value="Hybrid">Hybrid</option>
+    </select>
+    
+    <label>Plate Number:</label>
+    <input type="text" id="plate" placeholder="123 TN 4567" maxlength="11" required>
+    
+    <button type="submit">Register Vehicle</button>
+    <p style="font-size: 12px; margin-top: 10px; color: #7f8c8d;">Ensure all data is accurate before submitting.</p>
+  </form>
+
+  <h2>Previously Registered</h2>
+  <ul id="carList"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
